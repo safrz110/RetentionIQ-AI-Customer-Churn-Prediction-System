@@ -30,7 +30,7 @@ The model is trained on **170+ engineered features** drawn from 4 months of cust
 
 ##  Live Demo
 https://retentioniq-ai-customer-churn-prediction-0.streamlit.app
-> **Run it locally** — see [Quick Start]([#-quick-start]below.
+> **Run it locally** — see below.
 
 | Low Risk Customer | High Risk Customer |
 |---|---|
